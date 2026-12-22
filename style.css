@@ -5,3 +5,11 @@
 .price{display:block;color:#81ebce;font-size:clamp(12px,1.65vw,18px);margin-top:5px;font-weight:720}
 .price.offer{color:#ffdc91}.price small{display:block;color:#c1cedc;font-size:clamp(10px,1.3vw,12px);letter-spacing:0;font-weight:450}
 #info{font-size:14px;color:#c0cfe0;line-height:1.55;margin-bottom:12px}#info summary{cursor:pointer}#detailsPrice{margin:8px auto;font-size:14px;max-width:420px}#detailsPrice a{display:block;padding:4px}dialog img{max-height:53vh;max-width:76vw}dialog{overflow:auto}button{align-self:start}main button{display:flex;flex-direction:column;align-items:center}main button em{order:3}main button .price{order:2}main button img{width:100%;height:auto}section details button{width:100%}nav{padding-top:7px}
+[hidden]{display:none!important}
+.tabs{display:flex;gap:4px;padding:4px;background:#202d3b;border-radius:12px;margin-bottom:12px}
+.tabs a{flex:1;text-align:center;padding:10px 0;border-radius:9px;color:#cdd8e5;font-weight:700;text-decoration:none}
+.tabs a:hover{color:#ffda69}
+.tabs a[aria-current=page]{background:#ffda69;color:#101821}
+#gallery h2{margin-bottom:18px}
+#gallery .grid{align-items:start;row-gap:24px}
+@media(max-width:620px){#gallery .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
